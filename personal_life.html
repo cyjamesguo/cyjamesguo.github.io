@@ -4,29 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>James' Personal Life</title>
-  <link rel="icon" href="images/favicon.svg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Outfit:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="personal_life.css">
   <script>try{if(localStorage.getItem('jg-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}</script>
 </head>
 <body>
 <div class="page">
-  <nav class="nav">
-    <div class="nav-pill">
-      <a href="index.html" class="nav-accent">← Main Page</a>
-      <a href="#music">Music</a>
-      <a href="#gallery">Gallery</a>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="nav-name" href="index.html">CY James Guo<span lang="zh">过仲懿</span></a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#music">Music</a>
+        <a href="#gallery">Gallery</a>
+        <a href="index.html" class="nav-accent">← Main Page</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle light/dark mode"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.8 6.8 0 0 0 9.7 9.7z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.7 4.7l1.4 1.4M17.9 17.9l1.4 1.4M2.5 12h2M19.5 12h2M4.7 19.3l1.4-1.4M17.9 6.1l1.4-1.4"/></svg></button>
     </div>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">☾</button>
-  </nav>
+  </header>
 
   <header class="pl-head">
-    <div class="tile pl-hero">
+    <div class="pl-hero">
       <div class="pl-kicker">Music · Memories</div>
       <h1>James' <span>Personal Life</span></h1>
     </div>
-    <div class="tile pl-welcome">Welcome to my life! 🌈</div>
+    <p class="pl-welcome">Welcome to my life!</p>
   </header>
 
   <!-- ===== MUSIC ===== -->
@@ -45,7 +51,7 @@
         <span><span class="artist-en">Madonna</span><span class="artist-cn">麦当娜</span></span>
       </button>
       <button class="artist artist-faye" data-artist="faye">
-        <span class="artist-top"><span class="artist-count">23 songs</span><img class="artist-photo" src="images/artists/faye_wong.jpg" alt="Faye Wong"></span>
+        <span class="artist-top"><span class="artist-count">24 songs</span><img class="artist-photo" src="images/artists/faye_wong.jpg" alt="Faye Wong"></span>
         <span><span class="artist-en">Faye Wong</span><span class="artist-cn">王菲</span></span>
       </button>
       <button class="artist artist-gem" data-artist="gem">
@@ -100,6 +106,7 @@
         <iframe data-src="https://open.spotify.com/embed/track/1VafbH8IafwkBL8vT5EO9B?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         <iframe data-src="https://open.spotify.com/embed/track/5DAVlT3SCtb5zMnnSo5907?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         <iframe data-src="https://open.spotify.com/embed/track/1u25V63Qw64EkVh90Jyrmh?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe data-src="https://open.spotify.com/embed/track/2ACZ3Gr66MoMzMr6QeXIFG?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         <iframe data-src="https://open.spotify.com/embed/track/2kohrBWCEfuYdy21i6op2z?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         <iframe data-src="https://open.spotify.com/embed/track/1trbz4in4d19wWySJDNIlb?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         <iframe data-src="https://open.spotify.com/embed/track/0aWvHNZ36ZagH36grdZw59?utm_source=generator" title="Spotify track" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -150,42 +157,42 @@
       <p>A collection of my favorite memories</p>
     </div>
     <div class="gallery">
-      <figure class="photo"><img src="images/gallery/return.JPG" alt="Returned as full-time" loading="lazy"><figcaption>I returned as a full-time data manager!</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/corcept_internship.jpeg" alt="Summer Biostatistics Interns at Corcept" loading="lazy"><figcaption>Summer Biostatistics Interns at Corcept</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/taipei101.JPG" alt="My first trip to Taiwan" loading="lazy"><figcaption>My first trip to Taiwan</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/hku_summer_camp.jpg" alt="Made new friends at 2026 HKU Summer Camp of Dean's Master Fellowship" loading="lazy"><figcaption>Made new friends at 2026 HKU Summer Camp of Dean's Master Fellowship</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/hk_with_brad.jpg" alt="Met Bradley during my trip to Hong Kong 2026!" loading="lazy"><figcaption>Met Bradley during my trip to Hong Kong 2026!</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/bkk_2025.JPG" alt="Bangkok 2025" loading="lazy"><figcaption>Bangkok 2025</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/new_phone.jpeg" alt="I love my new phone!" loading="lazy"><figcaption>I love my new phone!</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/which_one.JPG" alt="Which one should I choose?" loading="lazy"><figcaption>Which one should I choose?</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/gladstone_first_day.jpeg" alt="First day at the Gladstone Institutes" loading="lazy"><figcaption>First day at the Gladstone Institutes</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/epi_graduation.JPG" alt="MS in EPI graduation" loading="lazy"><figcaption>MS in EPI graduation</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/ca_sunshine.jpg" alt="I love California!" loading="lazy"><figcaption>I love California!</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/ms_thesis_pre.JPG" alt="Presented my master's thesis" loading="lazy"><figcaption>Presented my master's thesis</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/12312024.PNG" alt="12/31/2024 last day of 2024!" loading="lazy"><figcaption>12/31/2024 last day of 2024!</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/brown.JPG" alt="Visiting Brown for PhD Application Preview" loading="lazy"><figcaption>Visiting Brown for PhD Application Preview</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/hawaii.PNG" alt="Summer trip to Hawaii" loading="lazy"><figcaption>Summer trip to Hawaii</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/23rd_bd.PNG" alt="I am 23!!" loading="lazy"><figcaption>I am 23!!</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/shower.jpg" alt="Modeling for a Photography Class" loading="lazy"><figcaption>Modeling for a Photography Class</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/tanning.JPG" alt="First Tanning 2024" loading="lazy"><figcaption>First Tanning 2024</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/santa_claus.JPG" alt="Shaving like Santa Claus" loading="lazy"><figcaption>Shaving like Santa Claus</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/yeah.JPG" alt="Repeating &quot;Baby&quot; by Justin Bieber" loading="lazy"><figcaption>Repeating &quot;Baby&quot; by Justin Bieber</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/dummy_face.JPG" alt="Play my dummy face" loading="lazy"><figcaption>Play my dummy face</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/stanford1.JPG" alt="I am the &quot;Stanford 1&quot;" loading="lazy"><figcaption>I am the &quot;Stanford 1&quot;</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/sanya.PNG" alt="Visiting Sanya with my date" loading="lazy"><figcaption>Visiting Sanya with my date</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/hangzhou_trip.JPG" alt="Visiting Hangzhou Xihu with my date" loading="lazy"><figcaption>Visiting Hangzhou Xihu with my date</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/ryan_lombardi.JPG" alt="Cornell Graduation — Ryan Lombardi, Cornell Vice President" loading="lazy"><figcaption>Cornell Graduation — Ryan Lombardi, Cornell Vice President</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/swim_with_me.JPG" alt="Come swim with me" loading="lazy"><figcaption>Come swim with me</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/advanced_swimming.JPG" alt="Finally took advanced swimming before I graduated" loading="lazy"><figcaption>Finally took advanced swimming before I graduated</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/dog_walk.JPG" alt="Going out for a dog walk" loading="lazy"><figcaption>Going out for a dog walk</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/skating.jpeg" alt="Going out for ice skating" loading="lazy"><figcaption>Going out for ice skating</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/cornell_observatory.JPG" alt="Visiting Cornell Observatory" loading="lazy"><figcaption>Visiting Cornell Observatory</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/dancing_in_shadow.jpeg" alt="Dancing in Shadow" loading="lazy"><figcaption>Dancing in Shadow</figcaption></figure>
-      <figure class="photo"><img src="images/gallery/yiheyuan.JPG" alt="Going to Yiheyuan with my first lover during COVID-19" loading="lazy"><figcaption>Going to Yiheyuan with my first lover during COVID-19</figcaption></figure>
+      <figure class="photo" style="--ar:1.5311"><img src="images/gallery/return.JPG" width="3664" height="2393" alt="Returned as full-time" loading="lazy"><figcaption>I returned as a full-time data manager!</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/corcept_internship.jpeg" width="4032" height="3024" alt="Summer Biostatistics Interns at Corcept" loading="lazy"><figcaption>Summer Biostatistics Interns at Corcept</figcaption></figure>
+      <figure class="photo" style="--ar:0.7502"><img src="images/gallery/taipei101.JPG" width="1592" height="2122" alt="My first trip to Taiwan" loading="lazy"><figcaption>My first trip to Taiwan</figcaption></figure>
+      <figure class="photo" style="--ar:1.5344"><img src="images/gallery/hku_summer_camp.jpg" width="1206" height="786" alt="Made new friends at 2026 HKU Summer Camp of Dean's Master Fellowship" loading="lazy"><figcaption>Made new friends at 2026 HKU Summer Camp of Dean's Master Fellowship</figcaption></figure>
+      <figure class="photo" style="--ar:0.7872"><img src="images/gallery/hk_with_brad.jpg" width="1206" height="1532" alt="Met Bradley during my trip to Hong Kong 2026!" loading="lazy"><figcaption>Met Bradley during my trip to Hong Kong 2026!</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/bkk_2025.JPG" width="2316" height="3088" alt="Bangkok 2025" loading="lazy"><figcaption>Bangkok 2025</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/new_phone.jpeg" width="3024" height="4032" alt="I love my new phone!" loading="lazy"><figcaption>I love my new phone!</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/which_one.JPG" width="3024" height="4032" alt="Which one should I choose?" loading="lazy"><figcaption>Which one should I choose?</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/gladstone_first_day.jpeg" width="2316" height="3088" alt="First day at the Gladstone Institutes" loading="lazy"><figcaption>First day at the Gladstone Institutes</figcaption></figure>
+      <figure class="photo" style="--ar:1.1791"><img src="images/gallery/epi_graduation.JPG" width="1060" height="899" alt="MS in EPI graduation" loading="lazy"><figcaption>MS in EPI graduation</figcaption></figure>
+      <figure class="photo" style="--ar:0.8003"><img src="images/gallery/ca_sunshine.jpg" width="1206" height="1507" alt="I love California!" loading="lazy"><figcaption>I love California!</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/ms_thesis_pre.JPG" width="3500" height="2625" alt="Presented my master's thesis" loading="lazy"><figcaption>Presented my master's thesis</figcaption></figure>
+      <figure class="photo" style="--ar:0.9257"><img src="images/gallery/12312024.PNG" width="1072" height="1158" alt="12/31/2024 last day of 2024!" loading="lazy"><figcaption>12/31/2024 last day of 2024!</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/brown.JPG" width="4284" height="5712" alt="Visiting Brown for PhD Application Preview" loading="lazy"><figcaption>Visiting Brown for PhD Application Preview</figcaption></figure>
+      <figure class="photo" style="--ar:0.8007"><img src="images/gallery/hawaii.PNG" width="1290" height="1611" alt="Summer trip to Hawaii" loading="lazy"><figcaption>Summer trip to Hawaii</figcaption></figure>
+      <figure class="photo" style="--ar:0.9772"><img src="images/gallery/23rd_bd.PNG" width="1287" height="1317" alt="I am 23!!" loading="lazy"><figcaption>I am 23!!</figcaption></figure>
+      <figure class="photo" style="--ar:0.6430"><img src="images/gallery/shower.jpg" width="3129" height="4866" alt="Modeling for a Photography Class" loading="lazy"><figcaption>Modeling for a Photography Class</figcaption></figure>
+      <figure class="photo" style="--ar:0.9847"><img src="images/gallery/tanning.JPG" width="3024" height="3071" alt="First Tanning 2024" loading="lazy"><figcaption>First Tanning 2024</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/santa_claus.JPG" width="4032" height="3024" alt="Shaving like Santa Claus" loading="lazy"><figcaption>Shaving like Santa Claus</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/yeah.JPG" width="3024" height="4032" alt="Repeating &quot;Baby&quot; by Justin Bieber" loading="lazy"><figcaption>Repeating &quot;Baby&quot; by Justin Bieber</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/dummy_face.JPG" width="3088" height="2316" alt="Play my dummy face" loading="lazy"><figcaption>Play my dummy face</figcaption></figure>
+      <figure class="photo" style="--ar:0.7500"><img src="images/gallery/stanford1.JPG" width="3024" height="4032" alt="I am the &quot;Stanford 1&quot;" loading="lazy"><figcaption>I am the &quot;Stanford 1&quot;</figcaption></figure>
+      <figure class="photo" style="--ar:0.5840"><img src="images/gallery/sanya.PNG" width="1290" height="2209" alt="Visiting Sanya with my date" loading="lazy"><figcaption>Visiting Sanya with my date</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/hangzhou_trip.JPG" width="4032" height="3024" alt="Visiting Hangzhou Xihu with my date" loading="lazy"><figcaption>Visiting Hangzhou Xihu with my date</figcaption></figure>
+      <figure class="photo" style="--ar:0.7835"><img src="images/gallery/ryan_lombardi.JPG" width="3022" height="3857" alt="Cornell Graduation — Ryan Lombardi, Cornell Vice President" loading="lazy"><figcaption>Cornell Graduation — Ryan Lombardi, Cornell Vice President</figcaption></figure>
+      <figure class="photo" style="--ar:0.7908"><img src="images/gallery/swim_with_me.JPG" width="2314" height="2926" alt="Come swim with me" loading="lazy"><figcaption>Come swim with me</figcaption></figure>
+      <figure class="photo" style="--ar:1.0958"><img src="images/gallery/advanced_swimming.JPG" width="686" height="626" alt="Finally took advanced swimming before I graduated" loading="lazy"><figcaption>Finally took advanced swimming before I graduated</figcaption></figure>
+      <figure class="photo" style="--ar:0.7498"><img src="images/gallery/dog_walk.JPG" width="1181" height="1575" alt="Going out for a dog walk" loading="lazy"><figcaption>Going out for a dog walk</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/skating.jpeg" width="3088" height="2316" alt="Going out for ice skating" loading="lazy"><figcaption>Going out for ice skating</figcaption></figure>
+      <figure class="photo" style="--ar:0.8194"><img src="images/gallery/cornell_observatory.JPG" width="2963" height="3616" alt="Visiting Cornell Observatory" loading="lazy"><figcaption>Visiting Cornell Observatory</figcaption></figure>
+      <figure class="photo" style="--ar:1.3333"><img src="images/gallery/dancing_in_shadow.jpeg" width="4032" height="3024" alt="Dancing in Shadow" loading="lazy"><figcaption>Dancing in Shadow</figcaption></figure>
+      <figure class="photo" style="--ar:0.5626"><img src="images/gallery/yiheyuan.JPG" width="750" height="1333" alt="Going to Yiheyuan with my first lover during COVID-19" loading="lazy"><figcaption>Going to Yiheyuan with my first lover during COVID-19</figcaption></figure>
     </div>
   </section>
 
-  <div class="credits">Artist photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Faye_Wong_(cropped).jpg" target="_blank" style="color:#8a909c;text-decoration:underline">Faye Wong</a> by Brandon Lim (CC BY-SA 2.0) · <a href="https://commons.wikimedia.org/wiki/File:Madonna_by_David_Shankbone_cropped.jpg" target="_blank" style="color:#8a909c;text-decoration:underline">Madonna</a> by David Shankbone (CC BY-SA 3.0) · <a href="https://commons.wikimedia.org/wiki/File:2018.09.22_%E5%A4%A7%E8%BF%9E%E5%95%86%E6%BC%94_%E9%82%93%E7%B4%AB%E6%A3%8B_(1).jpg" target="_blank" style="color:#8a909c;text-decoration:underline">G.E.M.</a> · <a href="https://commons.wikimedia.org/wiki/File:Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg" target="_blank" style="color:#8a909c;text-decoration:underline">Sabrina Carpenter</a> by Raph_PH. See each file page for full license.</div>
+  <div class="credits">Artist photos are cropped and belong to their owners. Sabrina Carpenter via <a href="https://open.spotify.com/artist/74KM79TiuVKeVCqs8QtB0B" target="_blank" rel="noopener">Spotify</a>, Madonna via <a href="https://people.com/madonna-coolest-throwback-photos-8696644" target="_blank" rel="noopener">People</a>. Faye Wong and G.E.M. photos supplied by the site owner.</div>
   <footer class="footer">Last Edited: August 2026 | © Designed and implemented by Zhongyi Guo 2023–2026. All rights reserved.</footer>
 </div>
 

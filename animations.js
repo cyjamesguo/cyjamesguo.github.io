@@ -12,12 +12,9 @@
 
   /* ---------- Light / dark mode ---------- */
   const toggle = $('#themeToggle');
-  const setIcon = () => { if (toggle) toggle.textContent = document.documentElement.classList.contains('dark') ? '☀' : '☾'; };
-  setIcon();
   if (toggle) toggle.addEventListener('click', () => {
     const dark = document.documentElement.classList.toggle('dark');
     try { localStorage.setItem('jg-theme', dark ? 'dark' : 'light'); } catch (e) {}
-    setIcon();
   });
 
   /* ---------- Filters ---------- */
@@ -32,7 +29,7 @@
     const start = $('button.active', bar);
     apply(start ? start.dataset.filter : 'all');
   }
-  setupFilter('work', () => $$('.work-card'), (el, v) => el.dataset.type === v);
+  setupFilter('work', () => $$('#workGrid .work-card'), (el, v) => el.dataset.type === v);
   setupFilter('proj', () => $$('.proj-card'), (el, v) => el.dataset.lang.split(' ').includes(v));
   setupFilter('pub', () => $$('.pub'), (el, v) => el.dataset.status === v);
 
@@ -59,6 +56,13 @@
     modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('.modal-close')) close(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) close(); });
   }
+
+  /* ---------- Keyboard access for clickable cards ---------- */
+  $$('[data-open]').forEach(el => {
+    if (el.tagName === 'A') return;
+    el.tabIndex = 0; el.setAttribute('role', 'button');
+    el.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === el) { e.preventDefault(); el.click(); } });
+  });
 
   /* ---------- Counter ---------- */
   $$('[data-count]').forEach(el => {
